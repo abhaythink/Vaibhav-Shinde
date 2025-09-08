@@ -1,0 +1,60 @@
+.youtube-form-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 24px 32px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  font-family: Arial, sans-serif;
+}
+
+.youtube-form-container h2 {
+  text-align: center;
+  color: #cc0000;
+  margin-bottom: 24px;
+}
+
+.youtube-form-container form div {
+  margin-bottom: 18px;
+}
+
+.youtube-form-container label {
+  font-weight: 500;
+  color: #222;
+}
+
+.youtube-form-container input[type="text"],
+.youtube-form-container input[type="email"] {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.youtube-form-container button[type="submit"] {
+  width: 100%;
+  padding: 10px 0;
+  background: #cc0000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.youtube-form-container button[type="submit"]:hover {
+  background: #a30000;
+}
+.error{
+    color: red;
+    font-size: 12px;
+    text-align: left;
+}
+.form-control {
+  margin-bottom: 20px;
+}
